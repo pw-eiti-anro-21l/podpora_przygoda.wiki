@@ -8,5 +8,6 @@
 2. Stosując odpowiednią instrukcję zbudować ją. 
 3. Po przejściu do pliku roboczego użyć komendy . install/setup.bash
 4. Wywołać komendę ros2 launch lab1 lab1_lauch.py
+## **Schemat**
 
-**## Schemat**
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/schemat.png)
