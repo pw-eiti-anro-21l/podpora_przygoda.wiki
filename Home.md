@@ -10,4 +10,3 @@
 4. Wywołać komendę ros2 launch lab1 lab1_lauch.py
 
 **## Schemat**
-https://ibb.co/XWjtz2r
