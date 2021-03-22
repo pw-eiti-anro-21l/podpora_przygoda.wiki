@@ -8,6 +8,3 @@
 2. Stosując odpowiednią instrukcję zbudować ją. 
 3. Po przejściu do pliku roboczego użyć komendy . install/setup.bash
 4. Wywołać komendę ros2 launch lab1 lab1_lauch.py
-
-## **Schemat**
-![](https://ibb.co/XWjtz2r)
