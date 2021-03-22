@@ -1,7 +1,7 @@
 ## **Opis plików źródłowych**
-**lab1_publisher.py** - plik główny odpowiedzialny za poprawne funkcjonowanie całego programu.
+**lab1_v2_publisher.py** - plik główny odpowiedzialny za poprawne funkcjonowanie całego programu.
 
-**lab1_launch.py** - plik roslaunch odpowiedzialny za uruchomienie poszczególnych węzłów (turtlesim_node i lab1_publisher)
+**lab1_v2_launch.py** - plik roslaunch odpowiedzialny za uruchomienie poszczególnych węzłów (turtlesim_node i lab1_publisher)
 
 ## **Instrukcja uruchomienia**
 1. Na początku z repozytorium należy pobrać paczkę, 
