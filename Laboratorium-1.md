@@ -16,5 +16,4 @@ Domyślnie do sterowania w programie przeznaczone są następujące klawisze:
 * **d** - prawo
 
 ## **Schemat**
-
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/schemat.png)
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/schemat.png)
