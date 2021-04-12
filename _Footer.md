@@ -1,24 +1,23 @@
 ## Tablica z parametrami DH
 Poniższe parametry przedstawione w tabeli służą do stworzenia zbudowania robota. 
 
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/tablica_DH.png)
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/tablica_DH.png)
 
 ## Wizualizacja manipulatora przy użyciu programu RViz2
 ### Stawy zablokowane
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/stat.png)
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/static.png)
 
 ### Stawy ruchome
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/dynamic.png)
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/din.png)
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/dynamic.png)
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/din.png)
 
 ## Schemat systemu
 ### Stawy zablokowane
-Informacje na temat dokładnych położeń robota i jego elementów są publikowane na temacie **_tf_** przy użyciu węzła **_robot state publisher_**. Temat **_robot description_** odpowiada za połączenie z wizualizatorem. ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/static_graph.png)
+Informacje na temat dokładnych położeń robota i jego elementów są publikowane na temacie **_tf_** przy użyciu węzła **_robot state publisher_**. Temat **_robot description_** odpowiada za połączenie z wizualizatorem. ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/static_graph.png)
 
 ### Stawy ruchome
 Oprócz węzła **_robot state publisher_** jest obecny także węzeł _**joint state publisher gui **_ . Jest on odpowiedzialny za generowanie wartości złączowych, w przypadku tego manipulatora zarówno kątów obrotu jak i przesunięć. Te informacje są publikowane na temacie **_joint states_** . 
-![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/dynamic_graph.png)
-
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/dynamic_graph.png)
 
 ## Sposób uruchomienia
 1. Pakiety, które należy zainstalować przed uruchomieniem wraz z odpowiednimi komendami:
