@@ -1,4 +1,4 @@
-.## Tablica z parametrami DH
+## Tablica z parametrami DH
 Poniższe parametry przedstawione w tabeli służą do stworzenia zbudowania robota. 
 
 ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/manipulator/urdf_tutorial/pictures/tablica_DH.png)
