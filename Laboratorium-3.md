@@ -13,7 +13,7 @@ Węzeł wykorzystywany do wyznaczania końcówki narzędzia przy zastosowaniu bi
 * w przypadku węzła nonkdl:`ros2 run lab3_v2 nonkdl`
 
 # Schemat
-*obrazek*
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/schemat.png)
 # Symulacja w programie RViz2 
 *obrazek*
 
