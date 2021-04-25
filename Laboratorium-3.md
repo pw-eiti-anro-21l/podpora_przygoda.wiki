@@ -17,6 +17,6 @@ Węzeł wykorzystywany do wyznaczania końcówki narzędzia przy zastosowaniu bi
 # Symulacja w programie RViz2 
 *obrazek*
 
-Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłów kdl nonkdl i te generowane przez TF nakładają się na siebie. W celu ich odróżnienia zmienione poszczególne długości oraz szerokości końcówek. 
+Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłów kdl nonkdl. W celu ich odróżnienia zmienione poszczególne długości oraz szerokości końcówek. 
 
 # Testy
