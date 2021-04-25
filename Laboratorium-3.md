@@ -20,3 +20,4 @@ Węzeł wykorzystywany do wyznaczania końcówki narzędzia przy zastosowaniu bi
 Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłów kdl nonkdl. W celu ich odróżnienia zmienione poszczególne długości oraz szerokości końcówek. 
 
 # Testy
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/wykres1.png)
