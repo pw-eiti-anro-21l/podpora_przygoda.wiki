@@ -21,3 +21,5 @@ Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłó
 
 # Testy
 ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/wykres1.png)
+
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/wykres2.png)
