@@ -15,7 +15,7 @@ Węzeł wykorzystywany do wyznaczania końcówki narzędzia przy zastosowaniu bi
 # Schemat
 ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/schemat.png)
 # Symulacja w programie RViz2 
-https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/poprawny_schemat.png
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/poprawny_schemat.png)
 
 Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłów kdl nonkdl. W celu ich odróżnienia zmienione poszczególne długości oraz szerokości końcówek. 
 
