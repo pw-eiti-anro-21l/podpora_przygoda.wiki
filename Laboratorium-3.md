@@ -21,7 +21,7 @@ Zarówno końcówki obrazujące układy współrzędnych pochodzące od węzłó
 
 # Problemy z węzłem kdl
 ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/problematyczny_schemat.png)
-https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/pozycje_kdl_i_nonkdl.png
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab3_v2/pozycje_kdl_i_nonkdl.png)
 
 # Testy
 Testów dokonano przy użyciu programu rqt_plot. Sprawdzono położenie oraz orientację końcówki w trakcie zmian jej położenia. Efekty uwieczniono na poniższych wykresach:
