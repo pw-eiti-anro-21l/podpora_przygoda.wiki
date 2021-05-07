@@ -7,7 +7,7 @@ Węzeł wykorzystywany do wyznaczania końcówki narzędzia przy zastosowaniu bi
 
 # Uruchomienie programu 
 1. Zbudowanie pakietu:`colcon build --symlink-install --packages-select lab3_v2`
-2. W nowym oknie należy uruchomić plik launch: `ros2 launch lab3_kinematyka_prosta lab3.launch.py`
+2. W nowym oknie należy uruchomić plik launch: `ros2 launch lab3_v2 demo.launch.py`
 3. W kolejnych oknach uruchomić węzły służące do rozwiązania prostej kinematyki manipulatora:
 * w przypadku węzła kdl: `ros2 run lab3_v2 kdl`
 * w przypadku węzła nonkdl:`ros2 run lab3_v2 nonkdl`
