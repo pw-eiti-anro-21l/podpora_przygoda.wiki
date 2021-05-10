@@ -16,7 +16,7 @@ Przy wykonywaniu tego zadania konieczne jest zainstalowanie nowego pakietu za po
 * `colcon build --symlink-install --packages-select interpolation`
 * `colcon build --symlink-install --packages-select lab4`
 2. W kolejnym oknie trzeba uruchomić program Rviz2 stosując komendę: ros2 launch `lab4 demo.launch.py`
-3. Na koniec w osobnych oknach należy węzły z serisem oraz klientem tak jak niżej:
+3. Na koniec w osobnych oknach należy węzły z serwisem oraz klientem tak jak niżej:
 * `ros2 run lab service`
 * `ros2 run lab4 client_oint  [x y z] [czas] [typ]`
 
@@ -25,7 +25,7 @@ Przy wykonywaniu tego zadania konieczne jest zainstalowanie nowego pakietu za po
 * `colcon build --symlink-install --packages-select interpolation`
 * `colcon build --symlink-install --packages-select lab4`
 2. W kolejnym oknie trzeba uruchomić program Rviz2 stosując komendę: ros2 launch `lab4 demo2.launch.py`
-3. Na koniec w osobnych oknach należy węzły z serisem oraz klientem tak jak niżej:
+3. Na koniec w osobnych oknach należy węzły z serwisem oraz klientem tak jak niżej:
 * `ros2 run lab service_oint`
 * `ros2 run lab4 client_oint  [x y z] [roll pitch yaw] [czas] [typ]`
 
