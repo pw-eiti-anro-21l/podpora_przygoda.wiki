@@ -29,6 +29,11 @@ Przy wykonywaniu tego zadania konieczne jest zainstalowanie nowego pakietu za po
 * `ros2 run lab service_oint`
 * `ros2 run lab4 client_oint  [x y z] [roll pitch yaw] [czas] [typ]`
 
+# Wizualizacje
+## Interpolacja w przestrzeni roboczej
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab4/pictures/wizualizacja_jint.png)
+## Interpolacja w przestrzeni operacyjnej
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab4/pictures/wizualizacja_oint.png)
 # Przeprowadzone testy 
 ## Interpolacja w przestrzeni roboczej
 ### Położenie przy interpolacji liniowej
