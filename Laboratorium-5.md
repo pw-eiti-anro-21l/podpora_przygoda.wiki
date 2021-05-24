@@ -11,7 +11,7 @@
 3. Następnie uruchamiamy węzęł ikin za pomocą komendy:
 `ros2 run lab5 ikin`
 4. W osobnych oknach należy uruchomić węzły z serwisem oraz klientem tak jak niżej:
-* `ros2 run lab5 service`
+* `ros2 run lab5 service_oint`
 * `ros2 run lab4 client_oint  [parametr_a] [parametr_b] [trajektoria] [czas]`
 
 # Wizualizacje
