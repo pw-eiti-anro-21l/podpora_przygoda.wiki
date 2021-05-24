@@ -1,7 +1,23 @@
 # Pliki źródłowe i ich opis
-* **oint.py**
-* **oint_srv.py**
-* **ikin.py**
+## **oint.py**
+Plik z węzłem klienta służącego do generowania trajektorii. Zawiera następujące parametry:
+* **param_a** 
+> dla trejektorii elipsy: półoś wielkia elipsy
+> dla trajektorii spirali: wysokość 
+* **param_b**
+> dla trejektorii elipsy: półoś małą elipsy
+> dla trajektorii spirali: promień
+* **type** typ trajektorii, istnieją dwie możliwości wyboru:
+> ellipse
+> spiral
+* **time_of_move** czas w jakim dana trajektoria zostanie wykreślona
+
+## ** oint_srv.py **
+Plik z węzłem serwisu odpowiedzialnego za generowanie trajektorii. 
+
+## ** ikin.py **
+Plik, w którym wykorzystywana jest odwrotna kinematyka manipulatora. Na podstawie położenia końcówki są wyznaczane odpowiednie wartości dla zmiennych złączowych.
+
 
 # Uruchomienie programu
 1. Na początku w osobnych oknach należy zbudować paczki: **interfaces** oraz **lab5** za pomocą poniższych komend:
