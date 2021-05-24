@@ -12,10 +12,10 @@ Plik z węzłem klienta służącego do generowania trajektorii. Zawiera następ
 > spiral
 * **time_of_move** czas w jakim dana trajektoria zostanie wykreślona
 
-## ** oint_srv.py **
+## **oint_srv.py**
 Plik z węzłem serwisu odpowiedzialnego za generowanie trajektorii. 
 
-## ** ikin.py **
+## **ikin.py**
 Plik, w którym wykorzystywana jest odwrotna kinematyka manipulatora. Na podstawie położenia końcówki są wyznaczane odpowiednie wartości dla zmiennych złączowych.
 
 
