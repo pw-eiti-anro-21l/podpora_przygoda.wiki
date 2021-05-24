@@ -37,3 +37,6 @@ Plik, w którym wykorzystywana jest odwrotna kinematyka manipulatora. Na podstaw
 
 ## Trajektoria: spirala
 ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab5/pictures/spiral_1.png) ![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab5/pictures/spiral_2.png)
+
+# Schemat
+![](https://github.com/pw-eiti-anro-21l/podpora_przygoda/blob/main/lab5/pictures/schemat.png)
