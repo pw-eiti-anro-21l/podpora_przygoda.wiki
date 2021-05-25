@@ -5,7 +5,7 @@ Plik z węzłem klienta służącego do generowania trajektorii. Zawiera następ
 > dla trejektorii elipsy: półoś wielkia elipsy
 > dla trajektorii spirali: wysokość 
 * **param_b**
-> dla trejektorii elipsy: półoś małą elipsy
+> dla trejektorii elipsy: półoś mała elipsy
 > dla trajektorii spirali: promień
 * **type** typ trajektorii, istnieją dwie możliwości wyboru:
 > ellipse
